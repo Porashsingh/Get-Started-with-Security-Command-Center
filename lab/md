@@ -1,0 +1,4 @@
+
+curl -LO https://raw.githubusercontent.com/Porashsingh/Get-Started-with-Security-Command-Center/refs/heads/main/porash.sh
+sudo chmod +x porash.sh
+./porash.sh
